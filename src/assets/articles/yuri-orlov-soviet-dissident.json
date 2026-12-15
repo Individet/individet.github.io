@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "id": "hero",
+    "url": "https://individet.no/logo.svg",
+    "license": "Public Domain",
+    "attribution": "Wikimedia Commons",
+    "alt": "Yuri Orlov: Fysikeren som risikerte alt for borgernes rettigheter"
+  },
+  "inline": [
+    {
+      "id": "yuri-orlov-soviet-dissident-1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Yuri_Orlov_%281986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0 nl",
+      "attribution": "Rob Croes for Anefo, via Wikimedia Commons",
+      "alt": "Joerie Orlov , kop\n24 november 1986"
+    },
+    {
+      "id": "yuri-orlov-soviet-dissident-2",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Joerie_Orlov_%2C_kop%2C_Bestanddeelnr_933-8226.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "attribution": "Rob Croes for Anefo, via Wikimedia Commons",
+      "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Joerie Orlov , kop\nDatum : 24 november 1986\nTrefwoorden : portretten\nPersoonsnaam : Joerie Orlov\nFotograaf : C"
+    },
+    {
+      "id": "yuri-orlov-soviet-dissident-3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Joerie_Orlov_%2C_kop%2C_Bestanddeelnr_933-8227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "attribution": "Rob Croes for Anefo, via Wikimedia Commons",
+      "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Joerie Orlov , kop\nDatum : 24 november 1986\nTrefwoorden : portretten\nPersoonsnaam : Joerie Orlov\nFotograaf : C"
+    }
+  ]
+}
