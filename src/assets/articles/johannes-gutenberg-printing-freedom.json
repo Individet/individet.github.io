@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "id": "hero",
+    "url": "https://individet.no/logo.svg",
+    "license": "Public Domain",
+    "attribution": "Wikimedia Commons",
+    "alt": "Johannes Gutenberg: Da trykkpressen brukte statsmakten"
+  },
+  "inline": [
+    {
+      "id": "johannes-gutenberg-printing-freedom-1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_printing_press_bringing_freedom_and_European_civilization_to_Africa_-_relief_on_the_Gutenberg_monument_in_Strasbourg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Nelson Minar from San Francisco, USA, via Wikimedia Commons",
+      "alt": "From the statue in the middle of Place Gutenberg commemorating the printing press. This plaque illustrates how printed laws helped bring civilization to Africa. The iconography here just amazes me."
+    }
+  ]
+}
